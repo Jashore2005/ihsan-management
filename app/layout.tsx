@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ihsan Management",
-  description: " INfuencer Marketing Agency",
+  description: " Influencer Marketing Agency",
 };
 
 export default function RootLayout({
